@@ -54,5 +54,8 @@
     <symbol id="email" width="24" height="24" viewBox="0 0 24 24">
       <path fill-rule="evenodd" d="M2 4h20v16H2V4Zm2 3.2V18h16V7.2l-8 5.6-8-5.6ZM5.9 6h12.2L12 10.3 5.9 6Z"/>
     </symbol>
+    <symbol id="download" width="24" height="24" viewBox="0 0 24 24">
+      <path d="M13 3v10.59l4.3-4.3 1.4 1.42-6 6-.7.7-.7-.7-6-6 1.4-1.42 4.3 4.3V3h2ZM3 19h18v2H3v-2Z"/>
+    </symbol>
   </defs>
 </svg>

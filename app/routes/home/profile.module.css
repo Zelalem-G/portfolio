@@ -132,6 +132,12 @@
   }
 }
 
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spaceM) var(--spaceL);
+}
+
 .button {
   opacity: 0;
   transition: opacity var(--durationXL) ease var(--durationL);
@@ -140,4 +146,23 @@
     transform: none;
     opacity: 1;
   }
+}
+
+/* Two small supporting photos under the main portrait */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spaceM);
+  width: 50%;
+  max-width: 340px;
+  margin-top: var(--spaceM);
+
+  @media (--mediaMobile) {
+    width: 66%;
+  }
+}
+
+.thumb {
+  position: relative;
+  width: 100%;
 }

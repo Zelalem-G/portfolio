@@ -1,6 +1,12 @@
 import profileImgLarge from '~/assets/profile-large.jpg';
 import profileImgPlaceholder from '~/assets/profile-placeholder.jpg';
 import profileImg from '~/assets/profile.jpg';
+import profile2ImgLarge from '~/assets/profile-2-large.jpg';
+import profile2ImgPlaceholder from '~/assets/profile-2-placeholder.jpg';
+import profile2Img from '~/assets/profile-2.jpg';
+import profile3ImgLarge from '~/assets/profile-3-large.jpg';
+import profile3ImgPlaceholder from '~/assets/profile-3-placeholder.jpg';
+import profile3Img from '~/assets/profile-3.jpg';
 import { Button } from '~/components/button';
 import { DecoderText } from '~/components/decoder-text';
 import { Divider } from '~/components/divider';
@@ -21,16 +27,18 @@ const ProfileText = ({ visible, titleId }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m Hamish, currently I live in Sydney working as a senior product designer at{' '}
-      <Link href="https://www.qwilr.com">Qwilr</Link>. My projects include UX design, UI
-      animations, and icon illustration. Being comfortable with code allows me to rapidly
-      prototype and validate experiences. If you’re interested in the tools and software I
-      use check out my <Link href="/uses">uses page</Link>.
+      I’m Zelalem, a full-stack software engineer based in Bahir Dar, Ethiopia, studying
+      Software Engineering at Bahir Dar University (graduating 2027). I build web apps end
+      to end: database schemas, REST and WebSocket APIs with Node.js and PostgreSQL, and
+      responsive front ends in React and Next.js. As an intern at EagleLion System
+      Technology I led a five-person team building WorkConnect, a local service
+      marketplace.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      In my spare time I like to practice Brazilian Jiu Jitsu, play video games, and{' '}
-      <Link href="/projects/volkihar-knight">make mods</Link>. I’m always down for hearing
-      about new projects, so feel free to drop me a line.
+      Lately I’m focused on the backend, designing APIs and real-time systems and going
+      deeper into Go. I sharpened my problem solving in the{' '}
+      <Link href="https://a2sv.org">A2SV</Link> program, and I’m looking for roles where I
+      can build reliable backend services. Feel free to drop me a line.
     </Text>
   </Fragment>
 );
@@ -55,15 +63,28 @@ export const Profile = ({ id, visible, sectionRef }) => {
           <div className={styles.content} ref={nodeRef}>
             <div className={styles.column}>
               <ProfileText visible={visible} titleId={titleId} />
-              <Button
-                secondary
-                className={styles.button}
-                data-visible={visible}
-                href="/contact"
-                icon="send"
-              >
-                Send me a message
-              </Button>
+              <div className={styles.buttons}>
+                <Button
+                  secondary
+                  className={styles.button}
+                  data-visible={visible}
+                  href="/contact"
+                  icon="send"
+                >
+                  Send me a message
+                </Button>
+                <Button
+                  secondary
+                  className={styles.button}
+                  data-visible={visible}
+                  href="/resume.pdf"
+                  icon="download"
+                  reloadDocument
+                  download="Zelalem_Getahun_Resume.pdf"
+                >
+                  Download résumé
+                </Button>
+              </div>
             </div>
             <div className={styles.column}>
               <div className={styles.tag} aria-hidden>
@@ -86,11 +107,37 @@ export const Profile = ({ id, visible, sectionRef }) => {
                   width={960}
                   height={1280}
                   sizes={`(max-width: ${media.mobile}px) 100vw, 480px`}
-                  alt="Me smiling like a goofball at the Qwilr office in Sydney"
+                  alt="Zelalem sitting in an office chair, wearing a black t-shirt"
                 />
                 <svg className={styles.svg} data-visible={visible} viewBox="0 0 136 766">
                   <use href={`${katakana}#katakana-profile`} />
                 </svg>
+              </div>
+              <div className={styles.gallery}>
+                <div className={styles.thumb}>
+                  <Image
+                    reveal
+                    delay={400}
+                    placeholder={profile2ImgPlaceholder}
+                    srcSet={`${profile2Img} 320w, ${profile2ImgLarge} 640w`}
+                    width={640}
+                    height={853}
+                    sizes="160px"
+                    alt="Zelalem smiling in a brown jacket"
+                  />
+                </div>
+                <div className={styles.thumb}>
+                  <Image
+                    reveal
+                    delay={600}
+                    placeholder={profile3ImgPlaceholder}
+                    srcSet={`${profile3Img} 320w, ${profile3ImgLarge} 640w`}
+                    width={640}
+                    height={853}
+                    sizes="160px"
+                    alt="Zelalem standing outdoors in front of a stone building"
+                  />
+                </div>
               </div>
             </div>
           </div>
