@@ -5,7 +5,6 @@ import { projects } from '~/data/projects';
 const staticPaths = [
   '/',
   '/contact',
-  '/uses',
 ];
 
 export const loader = () => {
