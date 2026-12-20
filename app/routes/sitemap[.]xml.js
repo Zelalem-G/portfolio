@@ -5,10 +5,7 @@ import { projects } from '~/data/projects';
 const staticPaths = [
   '/',
   '/contact',
-  '/articles',
   '/uses',
-  '/articles/hello-world',
-  '/articles/modern-styling-in-react',
 ];
 
 export const loader = () => {

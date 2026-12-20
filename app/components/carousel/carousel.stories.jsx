@@ -1,3 +1,6 @@
+import projectManagement from '~/assets/projects/project-management-1-texture.jpg';
+import sportzPlaceholder from '~/assets/projects/sportz-1-placeholder.jpg';
+import sportz from '~/assets/projects/sportz-1-texture.jpg';
 import { Carousel } from '~/components/carousel';
 import { StoryContainer } from '../../../.storybook/story-container';
 
@@ -9,19 +12,19 @@ export const Images = () => (
   <StoryContainer>
     <Carousel
       style={{ maxWidth: 800, width: '100%' }}
-      placeholder="/static/modern-styling-in-react-banner-placeholder.jpg"
+      placeholder={sportzPlaceholder}
       images={[
         {
-          src: '/static/modern-styling-in-react-banner.jpg',
-          alt: 'Neon pink and blue lights',
+          src: sportz,
+          alt: 'Sportz live match dashboard',
         },
         {
-          src: '/static/hello-world-banner.jpg',
-          alt: 'Geometric blue shapes',
+          src: projectManagement,
+          alt: 'Project Management SaaS dashboard',
         },
       ]}
-      width={1920}
-      height={1080}
+      width={1280}
+      height={800}
     />
   </StoryContainer>
 );

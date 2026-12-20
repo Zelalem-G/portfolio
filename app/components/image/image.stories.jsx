@@ -1,4 +1,5 @@
 import { Image } from '~/components/image';
+import { projectImage } from '~/data/project-images';
 import { StoryContainer } from '../../../.storybook/story-container';
 
 export default {
@@ -6,17 +7,14 @@ export default {
 };
 
 const imageData = {
-  alt: 'An abstract purple and pink neon thing',
-  src: '/static/modern-styling-in-react-banner.jpg',
-  width: 960,
-  height: 540,
-  placeholder: '/static/modern-styling-in-react-banner-placeholder.jpg',
+  alt: 'The Wild Oasis dashboard',
+  ...projectImage('wild-oasis-1'),
 };
 
 const Story = args => (
   <StoryContainer>
     <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0px, 960px)' }}>
-      <Image alt="An abstract purple and pink neon thing" {...imageData} {...args} />
+      <Image {...imageData} {...args} />
     </div>
   </StoryContainer>
 );
