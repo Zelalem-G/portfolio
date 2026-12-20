@@ -1,11 +1,18 @@
 {
-  "name": "Hamish Williams",
-  "role": "Designer",
-  "disciplines": ["Developer", "Prototyper", "Animator", "Illustrator", "Modder"],
-  "url": "https://hamishw.com",
-  "bluesky": "hamishw.com",
-  "figma": "@Hamish",
-  "github": "HamishMW",
-  "repo": "https://github.com/HamishMW/portfolio",
-  "ascii": "__  __  __\n\u005C \u005C \u005C \u005C \u005C\u2215\n \u005C \u005C\u2215\u005C \u005C\n  \u005C\u2215  \u005C\u2215\n"
+  "name": "Zelalem Getahun",
+  "role": "Software Engineer",
+  "disciplines": [
+    "Frontend",
+    "Backend",
+    "React",
+    "Next.js",
+    "Go"
+  ],
+  "url": "https://zelalem-portfolio.pages.dev",
+  "github": "Zelalem-G",
+  "linkedin": "zelalem-g",
+  "telegram": "Zele1",
+  "email": "zelalemg935@gmail.com",
+  "repo": "https://github.com/Zelalem-G/portfolio",
+  "ascii": " _____ ____\n|__  // ___|\n  / /| |  _\n / /_| |_| |\n/____|\\____|\n"
 }

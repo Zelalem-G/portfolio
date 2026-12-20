@@ -10,6 +10,7 @@
   max-width: 1024px;
   width: 100%;
   position: relative;
+  container-type: inline-size;
   top: calc(var(--spaceL) * -1);
 
   @media (--mediaDesktop) {
@@ -73,6 +74,11 @@
 
 .title {
   letter-spacing: -0.03em;
+}
+
+/* Scale the title to the text column so a long role still leaves room for the line */
+.text h2.title {
+  font-size: min(var(--fontSizeH0), 8.5cqi);
 }
 
 .row {

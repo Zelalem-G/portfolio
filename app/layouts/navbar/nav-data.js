@@ -21,18 +21,23 @@ export const navLinks = [
 
 export const socialLinks = [
   {
-    label: 'Bluesky',
-    url: `https://bsky.app/profile/${config.bluesky}`,
-    icon: 'bluesky',
-  },
-  {
-    label: 'Figma',
-    url: `https://www.figma.com/${config.figma}`,
-    icon: 'figma',
-  },
-  {
     label: 'Github',
     url: `https://github.com/${config.github}`,
     icon: 'github',
+  },
+  {
+    label: 'LinkedIn',
+    url: `https://www.linkedin.com/in/${config.linkedin}`,
+    icon: 'linkedin',
+  },
+  {
+    label: 'Telegram',
+    url: `https://t.me/${config.telegram}`,
+    icon: 'telegram',
+  },
+  {
+    label: 'Email',
+    url: `mailto:${config.email}`,
+    icon: 'email',
   },
 ];

@@ -1,25 +1,28 @@
-__  __  __
-\ \ \ \ \/
- \ \/\ \
-  \/  \/
+ _____ ____
+|__  // ___|
+  / /| |  _
+ / /_| |_| |
+/____|\____|
 
 The humans.txt file explains the team, technology,
 and graphic assets behind this site humanstxt.org.
 
 _______________________________________________________________________________
 
-DESIGNER | デザイナー
+DEVELOPER | 開発者
 
-Hamish Williams
-Hand crafted design & web development
+Zelalem Getahun
+Software Engineer
 
-Design tools:
-Figma
-Photoshop
-Blender
+github.com/Zelalem-G
+linkedin.com/in/zelalem-g
 
-twitter.com/hamishmw
-github.com/hamishmw
+_______________________________________________________________________________
+
+DESIGN | デザイン
+
+Based on the open-source portfolio by Hamish Williams (MIT)
+github.com/HamishMW/portfolio
 
 _______________________________________________________________________________
 
