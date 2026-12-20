@@ -102,11 +102,20 @@
       --width: 180%;
     }
 
+    /* Laptop in the left column: nudge left, clear of the navbar */
+    .summary[data-alternate='true'] & {
+      left: -8%;
+    }
+
     @media (--mediaTablet) {
       --width: 140%;
 
       top: 10%;
       left: 0;
+
+      .summary[data-alternate='true'] & {
+        left: 0;
+      }
     }
   }
 
@@ -164,14 +173,28 @@
     bottom: 24%;
     transform: translateY(50%);
 
+    .summary[data-alternate='true'] & {
+      right: auto;
+      left: 0;
+    }
+
     @media (--mediaTablet) {
       width: 80%;
       right: -10%;
       bottom: 18%;
+
+      .summary[data-alternate='true'] & {
+        right: -10%;
+        left: auto;
+      }
     }
 
     @media (--mediaMobile) {
       right: 0;
+
+      .summary[data-alternate='true'] & {
+        right: 0;
+      }
     }
   }
 

@@ -1,0 +1,16 @@
+.images {
+  display: grid;
+  gap: var(--space2XL);
+  width: 100%;
+
+  @media (--mediaMobile) {
+    gap: var(--spaceXL);
+  }
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--spaceM) var(--spaceXL);
+}

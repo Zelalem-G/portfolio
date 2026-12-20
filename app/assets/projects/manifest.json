@@ -1,0 +1,56 @@
+{
+  "project-management-1": {
+    "width": 1280,
+    "height": 639,
+    "largeWidth": 1804,
+    "textureLargeWidth": 1804
+  },
+  "project-management-2": {
+    "width": 1280,
+    "height": 644,
+    "largeWidth": 1786,
+    "textureLargeWidth": 1786
+  },
+  "project-management-3": {
+    "width": 1280,
+    "height": 554,
+    "largeWidth": 1833,
+    "textureLargeWidth": 1833
+  },
+  "sportz-1": {
+    "width": 1280,
+    "height": 746,
+    "largeWidth": 1840,
+    "textureLargeWidth": 1840
+  },
+  "wild-oasis-1": {
+    "width": 1280,
+    "height": 564,
+    "largeWidth": 1872,
+    "textureLargeWidth": 1872
+  },
+  "wild-oasis-2": {
+    "width": 1280,
+    "height": 562,
+    "largeWidth": 1894,
+    "textureLargeWidth": 1894
+  },
+  "work-connect-1": {
+    "width": 994,
+    "height": 700,
+    "largeWidth": 994,
+    "textureLargeWidth": 1280
+  },
+  "work-connect-2": {
+    "width": 880,
+    "height": 724,
+    "largeWidth": 880,
+    "textureLargeWidth": 1280
+  },
+  "work-connect-3": {
+    "width": 1039,
+    "height": 724,
+    "largeWidth": 1039,
+    "textureLargeWidth": 1280
+  }
+}
