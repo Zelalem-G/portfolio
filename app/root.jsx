@@ -11,8 +11,7 @@ import {
 } from '@remix-run/react';
 import { createCookieSessionStorage, json } from '@remix-run/cloudflare';
 import { ThemeProvider, themeStyles } from '~/components/theme-provider';
-import GothamBook from '~/assets/fonts/gotham-book.woff2';
-import GothamMedium from '~/assets/fonts/gotham-medium.woff2';
+import Montserrat from '@fontsource-variable/montserrat/files/montserrat-latin-wght-normal.woff2';
 import { useEffect } from 'react';
 import { Error } from '~/layouts/error';
 import { VisuallyHidden } from '~/components/visually-hidden';
@@ -26,14 +25,7 @@ import './global.module.css';
 export const links = () => [
   {
     rel: 'preload',
-    href: GothamMedium,
-    as: 'font',
-    type: 'font/woff2',
-    crossOrigin: '',
-  },
-  {
-    rel: 'preload',
-    href: GothamBook,
+    href: Montserrat,
     as: 'font',
     type: 'font/woff2',
     crossOrigin: '',

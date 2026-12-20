@@ -142,7 +142,8 @@
   &[data-plus='true']::before {
     content: '+';
     margin-right: 10px;
-    opacity: 0.4;
+    color: var(--accent);
+    opacity: 0.8;
   }
 
   &[data-status='entering'] {

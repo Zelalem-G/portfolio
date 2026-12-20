@@ -37,6 +37,5 @@ _______________________________________________________________________________
 
 FONTS | フォント
 
-Gotham
-IPA Gothic Regular
-Hiragino Kaku Gothic W8
+Montserrat (SIL Open Font License)
+System Japanese fonts

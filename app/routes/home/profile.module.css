@@ -165,4 +165,20 @@
 .thumb {
   position: relative;
   width: 100%;
+  outline: 2px solid transparent;
+  outline-offset: 4px;
+  transition: outline-color var(--durationS) ease;
+
+  &:hover {
+    outline-color: var(--accent);
+  }
+
+  @media (--mediaUseMotion) {
+    transition-property: outline-color, transform;
+    transition-timing-function: var(--bezierFastoutSlowin);
+
+    &:hover {
+      transform: translateY(-6px);
+    }
+  }
 }
